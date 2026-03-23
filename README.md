@@ -13,7 +13,7 @@ The [original collection](https://howborisusesclaudecode.com) covers 42 tips fro
 ```bash
 mkdir -p ~/.claude/commands
 curl -L -o ~/.claude/commands/boris-cherny.md \
-  https://raw.githubusercontent.com/YOUR_USERNAME/boris-cherny-claude-code/main/SKILL.md
+  https://raw.githubusercontent.com/arjangirijobs/boris-cherny-claude-code/main/SKILL.md
 ```
 
 Then in any Claude Code session:
